@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Railway Reports Collection</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .intro {
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 15px;
+    }
+
+    .theme-card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .theme-card:hover {
+      background: #eef4ff;
+      transform: translateY(-3px);
+    }
+
+    .theme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .content-section {
+      display: none;
+      margin-top: 25px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .content-section h2 {
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .back-btn {
+      margin-bottom: 10px;
+      display: inline-block;
+      cursor: pointer;
+      color: #2c3e50;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Railway Reports Collection</h1>
+  <p>Library Guide to Thematic Report Collections</p>
+</header>
+
+<div class="container">
+
+  <div id="home">
+    <p class="intro">
+      Explore the library’s railway reports collection through curated themes. 
+      These reports cover safety, policy, engineering, and historical developments.
+    </p>
+
+    <div class="theme-grid">
+
+      <div class="theme-card" onclick="showSection('safety')">
+        <h3>🚆 Railway Safety & Accident Reports</h3>
+        <p>Accident inquiries and safety investigations.</p>
+      </div>
+
+      <div class="theme-card" onclick="showSection('annual')">
+        <h3>📊 Annual Reports & Performance</h3>
+        <p>Year-wise performance and financial reports.</p>
+      </div>
+
+      <div class="theme-card" onclick="showSection('committee')">
+        <h3>🏛️ Committees & Reforms</h3>
+        <p>Policy reforms and inquiry committees.</p>
+      </div>
+
+      <div class="theme-card" onclick="showSection('technical')">
+        <h3>⚙️ Technical & Engineering</h3>
+        <p>RDSO manuals and engineering documents.</p>
+      </div>
+
+      <div class="theme-card" onclick="showSection('policy')">
+        <h3>📜 Governance & Administration</h3>
+        <p>Government and railway board records.</p>
+      </div>
+
+      <div class="theme-card" onclick="showSection('stats')">
+        <h3>📈 Statistics & Data</h3>
+        <p>Statistical reports and datasets.</p>
+      </div>
+
+      <div class="theme-card" onclick="showSection('heritage')">
+        <h3>🕰️ Heritage & Rare Collection</h3>
+        <p>Archival and rare railway documents.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Sections -->
+
+  <div id="safety" class="content-section">
+    <span class="back-btn" onclick="goBack()">← Back</span>
+    <h2>🚆 Railway Safety & Accident Reports</h2>
+    <ul>
+      <li>Indian Railways Accident Report 1966–67</li>
+      <li>Indian Railways Accident Report 1967–68</li>
+      <li>Accident Inquiry Report – Sample Entry</li>
+    </ul>
+  </div>
+
+  <div id="annual" class="content-section">
+    <span class="back-btn" onclick="goBack()">← Back</span>
+    <h2>📊 Annual Reports & Performance</h2>
+    <ul>
+      <li>Annual Report & Accounts 2011–12</li>
+      <li>Annual Report – Sample Entry</li>
+    </ul>
+  </div>
+
+  <div id="committee" class="content-section">
+    <span class="back-btn" onclick="goBack()">← Back</span>
+    <h2>🏛️ Committees & Reforms</h2>
+    <ul>
+      <li>Railway Reforms Committee Report</li>
+      <li>Inquiry Commission Report – Sample</li>
+    </ul>
+  </div>
+
+  <div id="technical" class="content-section">
+    <span class="back-btn" onclick="goBack()">← Back</span>
+    <h2>⚙️ Technical & Engineering</h2>
+    <ul>
+      <li>RDSO Technical Report</li>
+      <li>Engineering Manual – Sample</li>
+    </ul>
+  </div>
+
+  <div id="policy" class="content-section">
+    <span class="back-btn" onclick="goBack()">← Back</span>
+    <h2>📜 Governance & Administration</h2>
+    <ul>
+      <li>Railway Board Proceedings</li>
+      <li>Policy Document – Sample</li>
+    </ul>
+  </div>
+
+  <div id="stats" class="content-section">
+    <span class="back-btn" onclick="goBack()">← Back</span>
+    <h2>📈 Statistics & Data</h2>
+    <ul>
+      <li>Railway Statistical Abstract</li>
+      <li>Data Report – Sample</li>
+    </ul>
+  </div>
+
+  <div id="heritage" class="content-section">
+    <span class="back-btn" onclick="goBack()">← Back</span>
+    <h2>🕰️ Heritage & Rare Collection</h2>
+    <ul>
+      <li>Proceedings of Annual Meeting (1965)</li>
+      <li>Rare Railway Report – Sample</li>
+    </ul>
+  </div>
+
+</div>
+
+<script>
+  function showSection(id) {
+    document.getElementById("home").style.display = "none";
+    document.querySelectorAll(".content-section").forEach(sec => sec.style.display = "none");
+    document.getElementById(id).style.display = "block";
+  }
+
+  function goBack() {
+    document.getElementById("home").style.display = "block";
+    document.querySelectorAll(".content-section").forEach(sec => sec.style.display = "none");
+  }
+</script>
+
+</body>
+</html>
